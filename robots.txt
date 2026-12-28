@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://superstitiousseiya.github.io/padulong-app/sitemap.xml
